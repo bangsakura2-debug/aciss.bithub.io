@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT AWALL CORP IN SUN | ACISku</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --midnight: #0F172A;
+            --gold: #D4AF37;
+            --white: #FFFFFF;
+            --bg-soft: #F8FAFC;
+            --text-muted: #64748B;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+        
+        body { 
+            background-color: var(--bg-soft); 
+            color: var(--midnight); 
+            line-height: 1.7; 
+            overflow-x: hidden; 
+        }
+        
+        /* Premium Background Pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: 
+                linear-gradient(rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: -1;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Profile Section */
+        .profile-section { 
+            padding: 80px 0 40px; 
+            text-align: center; 
+        }
+        
+        .profile-section h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--midnight);
+        }
+        
+        .profile-section p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* LOGO BARU DENGAN OPTIMASI BACKGROUND PUTIH */
+        .logo-img { 
+            width: 100%;
+            max-width: 320px; 
+            height: auto; 
+            margin-bottom: 25px; 
+            display: inline-block;
+            vertical-align: middle;
+            object-fit: contain;
+            border-radius: 16px; /* Memberikan sedikit kelengkungan halus pada sudut logo */
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); /* Bayangan lembut agar logo putih terlihat menonjol */
+        }
+
+        /* Features Section */
+        .features-section { 
+            padding: 40px 0 60px; 
+        }
+        
+        .features-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 40px; 
+        }
+        
+        .feature-card { 
+            background: var(--white); 
+            border-radius: 30px; 
+            overflow: hidden; 
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 15px 0 #E2E8F0; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 0 #CBD5E1;
+        }
+        
+        .feature-img-container {
+            width: 100%;
+            height: 230px;
+            background-color: #F1F5F9; 
+            overflow: hidden;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .feature-img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+        }
+        
+        .feature-content { 
+            padding: 40px; 
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .feature-content h3 {
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            color: var(--midnight);
+        }
+        
+        .feature-content p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 30px;
+        }
+
+        .btn-label {
+            display: block; 
+            font-size: 0.85em; 
+            margin-bottom: 12px; 
+            color: #2563eb; 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 1px;
+        }
+
+        /* Bottom CTA Section */
+        .cta-section { 
+            padding: 60px 0 100px; 
+            text-align: center; 
+        }
+
+        .cta-banner {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('images (3).jpeg');
+            background-size: cover;
+            background-position: center;
+            padding: 50px 30px;
+            border-radius: 30px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border: 1px solid rgba(214, 175, 55, 0.3);
+        }
+
+        .cta-banner h3 {
+            color: var(--white);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .cta-banner p {
+            color: #94A3B8;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .action-buttons { 
+            display: flex; 
+            justify-content: center; 
+            gap: 15px; 
+            flex-wrap: wrap; 
+        }
+
+        /* Buttons Style */
+        .btn { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 12px; 
+            padding: 18px 36px; 
+            border-radius: 15px; 
+            font-weight: 700; 
+            cursor: pointer;
+            border-bottom: 7px solid rgba(0,0,0,0.2);
+            transition: all 0.1s ease;
+            text-decoration: none;
+            justify-content: center;
+        }
+        
+        .btn:hover {
+            opacity: 0.95;
+        }
+        
+        .btn:active { 
+            transform: translateY(4px); 
+            border-bottom: 3px solid rgba(0,0,0,0.2); 
+        }
+        
+        .btn-toko { background-color: var(--gold); color: var(--white); }
+        .btn-jasa { background-color: var(--midnight); color: var(--white); border: 1px solid rgba(255,255,255,0.2); }
+        .btn-wa { background-color: #25D366; color: var(--white); }
+        .btn-merah { background-color: #dc2626; color: var(--white); }
+
+        /* Footer */
+        footer { 
+            background-color: var(--midnight); 
+            color: #94A3B8; 
+            padding: 80px 0 50px; 
+            text-align: center; 
+        }
+        
+        footer h2 {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+        }
+
+        footer p {
+            margin-bottom: 15px;
+            font-size: 1rem;
+            color: #CBD5E1;
+        }
+        
+        footer i {
+            margin-right: 10px;
+            color: var(--gold);
+        }
+
+        .copyright-text {
+            margin-top: 35px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 25px;
+            font-size: 0.9rem;
+            color: #64748B;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Text 3D Effect */
+        .text-3d {
+            text-shadow: 2px 2px 0px #cbd5e1, 4px 4px 0px #94a3b8;
+            font-weight: 800;
+        }
+        
+        footer .text-3d {
+            text-shadow: 2px 2px 0px #1E293B, 4px 4px 0px #0F172A;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 992px) {
+            .profile-section h1 { font-size: 2.5rem; }
+            .features-grid { gap: 30px; }
+        }
+
+        @media (max-width: 768px) {
+            .profile-section { padding: 60px 0 40px; }
+            .profile-section h1 { font-size: 2rem; }
+            .feature-card { border-radius: 20px; box-shadow: 0 10px 0 #E2E8F0; }
+            .feature-card:hover { transform: translateY(-5px); box-shadow: 0 15px 0 #CBD5E1; }
+            .feature-img-container { height: 180px; }
+            .feature-content { padding: 30px; }
+            .btn { width: 100%; padding: 16px 32px; }
+            footer h2 { font-size: 1.5rem; }
+            .cta-banner { padding: 35px 20px; }
+            .cta-banner h3 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="profile-section">
+        <div class="container">
+            <img src="8908_b5627e3369f88966e5d4b817712fa638-4_2_2026, 10.24.38_20260618_082003_0000.png" alt="Logo ACISku" class="logo-img">
+            <h1 class="text-3d">LAYANAN PRODUK & JASA DIGITAL</h1>
+            <p>Dapatkan produk berkualitas tinggi dan layanan profesional dengan harga terbaik melalui platform digital terintegrasi kami.</p>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                
+                <div class="feature-card">
+                    <div class="feature-img-container">
+                        <img src="images.jpeg" alt="Kualitas Terjamin" class="feature-img">
+                    </div>
+                    <div class="feature-content">
+                        <div>
+                            <h3 class="text-3d">KUALITAS TERJAMIN</h3>
+                            <p>Kami menerapkan standarisasi mutu produk yang ketat sebagai jaminan kepuasan utama dalam setiap pengalaman berbelanja Anda.</p>
+                        </div>
+                        <div>
+                            <span class="btn-label">Klik Tombol:</span>
+                            <a href="https://berikhtiar.com/awallcorp.aaa" target="_blank" class="btn btn-toko"><i class="fas fa-shopping-bag"></i> Kunjungi Toko Online</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-img-container">
+                        <img src="images (1).jpeg" alt="Kemudahan Akses" class="feature-img">
+                    </div>
+                    <div class="feature-content">
+                        <div>
+                            <h3 class="text-3d">KEMUDAHAN AKSES</h3>
+                            <p>Nikmati sistem integrasi transaksi digital terpadu yang dirancang khusus untuk keamanan, transparansi, dan kecepatan akses.</p>
+                        </div>
+                        <div>
+                            <span class="btn-label">Klik Tombol:</span>
+                            <a href="https://acisku.olshopku.com" target="_blank" class="btn btn-jasa"><i class="fas fa-laptop-code"></i> Jelajahi Jasa Digital</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-img-container">
+                        <img src="images (2).jpeg" alt="Pelayanan Prima" class="feature-img">
+                    </div>
+                    <div class="feature-content">
+                        <div>
+                            <h3 class="text-3d">PELAYANAN PRIMA</h3>
+                            <p>Tim kami berdedikasi untuk memberikan respons cepat, solusi tepat, dan layanan profesional untuk menangani setiap kebutuhan Anda.</p>
+                        </div>
+                        <div>
+                            <span class="btn-label">Klik Tombol:</span>
+                            <a href="https://wa.me/6283853321999" target="_blank" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Hubungi via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-banner">
+                <h3>Mengenal Lebih Dekat Kami</h3>
+                <p>Temukan informasi legalitas resmi, visi misi perusahaan, serta portofolio pengerjaan digital secara lengkap.</p>
+                <div class="action-buttons">
+                    <a href="https://aciss.com.free" target="_blank" class="btn btn-merah"><i class="fas fa-link"></i> Profil Perusahaan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2 class="text-3d">PT AWALL CORP IN SUN</h2>
+            <p>
+                <i class="fas fa-envelope"></i> awallcorpinsun@gmail.com
+            </p>
+            <p style="max-width: 700px; margin: 0 auto 15px;">
+                <i class="fas fa-map-marker-alt"></i> Jl. Kamurang 2 Kasturi, Kec. Kuningan, Kab. Kuningan, JAWA BARAT
+            </p>
+            <p class="copyright-text">©2018 Copyright. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
